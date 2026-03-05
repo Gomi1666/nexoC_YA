@@ -1,0 +1,5 @@
+{
+  "name": "CobroYA",
+  "description": "Sistema de gestión de créditos y cobros diarios con seguimiento de clientes, historial de pagos y análisis de flujo de dinero.",
+  "requestFramePermissions": []
+}

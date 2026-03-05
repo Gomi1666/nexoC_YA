@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.5rem;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-slate-50 text-slate-900 transition-colors duration-300;
+  }
+  
+  .dark body {
+    @apply bg-slate-950 text-slate-100;
+  }
+
+  .pink body {
+    @apply bg-pink-50 text-pink-900;
+  }
+
+  /* Improved contrast for light mode text */
+  .text-slate-500 {
+    @apply text-slate-600;
+  }
+  .text-slate-400 {
+    @apply text-slate-500;
+  }
+
+  /* Pink theme overrides */
+  .pink .glass {
+    @apply bg-white/90 border-pink-200 shadow-pink-100;
+  }
+  .pink .text-slate-900, .pink .text-slate-700 {
+    @apply text-pink-900;
+  }
+  .pink .text-slate-500, .pink .text-slate-600 {
+    @apply text-pink-600;
+  }
+  .pink .bg-emerald-500 {
+    @apply bg-pink-500;
+  }
+  .pink .text-emerald-500, .pink .text-emerald-600 {
+    @apply text-pink-600;
+  }
+  .pink .border-emerald-500 {
+    @apply border-pink-500;
+  }
+  .pink .shadow-emerald-500\/30 {
+    @apply shadow-pink-500/30;
+  }
+}
+
+.glass {
+  @apply bg-white border border-slate-200 shadow-xl;
+}
+
+.dark .glass {
+  @apply bg-slate-900/80 border-slate-800/50 backdrop-blur-md;
+}
+
